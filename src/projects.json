@@ -1,0 +1,429 @@
+[
+  {
+    "id": "kun",
+    "name": "KUN",
+    "sub": [
+      "تطبيق واحد لإدارة المتجر والتسوّق",
+      "A marketplace for sellers and shoppers"
+    ],
+    "desc": [
+      "أتولّى تطوير تجربة البائع، من إضافة المنتجات وتحديث المخزون إلى شحن الطلبات ومراجعة المرتجعات والأرباح. وللمشتري، أتحت تعديل اللون والمقاس من الحقيبة وتتبّع الشحنة كضيف.",
+      "I own the seller experience, from listing products and updating stock to shipping orders and reviewing refunds and earnings. On the buyer side, shoppers can change size or colour in the bag and track orders without an account."
+    ],
+    "skills": [
+      "Flutter",
+      "GraphQL",
+      "Hive",
+      "Deep links",
+      "Crashlytics",
+      "GitHub Actions"
+    ],
+    "role": [
+      "مطوّر Flutter ضمن فريق KUN · مسؤول عن تطبيق البائع",
+      "Flutter Developer · Seller app development"
+    ],
+    "platforms": [
+      "mobile"
+    ],
+    "images": [
+      {
+        "src": "/images/kun0.webp",
+        "alt": [
+          "واجهة المتجر",
+          "Storefront"
+        ]
+      },
+      {
+        "src": "/images/kun1.webp",
+        "alt": [
+          "تفاصيل المنتج",
+          "Product details"
+        ]
+      },
+      {
+        "src": "/images/kun2.webp",
+        "alt": [
+          "المصممون",
+          "Designers"
+        ]
+      },
+      {
+        "src": "/images/kun3.webp",
+        "alt": [
+          "التصنيفات",
+          "Categories"
+        ]
+      },
+      {
+        "src": "/images/kun4.webp",
+        "alt": [
+          "المفضلة",
+          "Wishlist"
+        ]
+      }
+    ],
+    "solution": [
+      "صمّمت آلية تحتفظ برابط الإعلان أثناء تسجيل الدخول حتى يصل المشتري إلى المنتج المقصود. وفصلت تتبّع الحملات عن إتمام الطلب حتى لا ينتظر المشتري استجابة خدمة التتبّع.",
+      "I designed deep links that remember the advertised product through sign-in. Campaign tracking runs separately, so checkout never has to wait for the attribution service."
+    ],
+    "links": {
+      "App Store": "https://apps.apple.com/eg/app/kun-arabian/id6809720734",
+      "Google Play": "https://play.google.com/store/apps/details?id=com.kunarabian"
+    }
+  },
+  {
+    "id": "bebo",
+    "name": "Bebo",
+    "sub": [
+      "حجوزات الصالون من هاتف العميل إلى جدول الفريق",
+      "Barbershop bookings, check-in and loyalty"
+    ],
+    "desc": [
+      "يختار العميل الخدمة والموعد من هاتفه، ويظهر الحجز في جدول الصالون. عند وصوله، يسجّل الفريق حضوره من لوحة الإدارة وتُضاف الزيارة إلى بطاقة الولاء.",
+      "A customer picks a service and a time on their phone. The booking appears on the shop’s schedule, where staff check the customer in and credit the visit to their loyalty card."
+    ],
+    "skills": [
+      "Flutter",
+      "Vue.js",
+      "React",
+      "Node.js",
+      "Firebase"
+    ],
+    "role": [
+      "مطور تطبيقات وويب وخدمات خلفية",
+      "Full-Stack Developer · Client project"
+    ],
+    "platforms": [
+      "mobile",
+      "web"
+    ],
+    "images": [
+      {
+        "src": "/images/bebo0.webp",
+        "alt": [
+          "الرئيسية بالعربية",
+          "Arabic home screen"
+        ]
+      },
+      {
+        "src": "/images/bebo1.webp",
+        "alt": [
+          "المواعيد بالعربية",
+          "Arabic time picker"
+        ]
+      },
+      {
+        "src": "/images/bebo2.webp",
+        "alt": [
+          "الرئيسية بالإنجليزية",
+          "English home screen"
+        ]
+      },
+      {
+        "src": "/images/bebo3.webp",
+        "alt": [
+          "المواعيد بالإنجليزية",
+          "English time picker"
+        ]
+      }
+    ],
+    "solution": [
+      "بنيت تطبيق العميل بـFlutter ولوحة الإدارة بـVue وربطتهما بخدمة Express. يستطيع صاحب الصالون تعديل الأسعار ومحتوى الموقع بالعربية والإنجليزية من لوحة الإدارة مباشرة.",
+      "I built the Flutter app and Vue dashboard around an Express API. From the same dashboard, the owner can change prices and edit the Arabic and English versions of the React website."
+    ]
+  },
+  {
+    "id": "taaly",
+    "name": "Taaly",
+    "sub": [
+      "حجز جلسات اللغة والتدرّب مع مدرّب ذكي",
+      "Live language coaching and AI practice"
+    ],
+    "desc": [
+      "طوّرت حجز الجلسات ومزامنتها مع التقويم، وغرف المحادثة ومكالمات الفيديو بين المتعلّم والمدرّب. وأضفت جلسات تفاعلية يكيّف فيها مدرّب بالذكاء الاصطناعي التدريب مع المتعلّم.",
+      "I built session booking, calendar sync and live video rooms for learners and coaches. I also delivered AI Coaches, where learners practise in real time with a coach that adapts the session to them."
+    ],
+    "skills": [
+      "Flutter",
+      "BLoC",
+      "Firebase",
+      "Stripe",
+      "In-App Purchases",
+      "CI/CD"
+    ],
+    "role": [
+      "مطوّر Flutter · مسؤول عن إصدارات التطبيق",
+      "Flutter Developer · Mobile releases"
+    ],
+    "platforms": [
+      "mobile"
+    ],
+    "images": [
+      {
+        "src": "/images/taaly0.webp",
+        "alt": [
+          "أيقونة التطبيق",
+          "App icon"
+        ]
+      },
+      {
+        "src": "/images/taaly1.webp",
+        "alt": [
+          "صورة الترحيب",
+          "Onboarding artwork"
+        ]
+      }
+    ],
+    "solution": [
+      "ربطت شحن المحفظة بـStripe والمشتريات داخل التطبيق. وبين الجلسات، يستطيع المتعلّم تسجيل رسالة صوتية ومتابعة موضع التشغيل عند مراجعة ردّ المدرّب.",
+      "I integrated Stripe and in-app purchases for wallet top-ups. Between sessions, learners can record voice notes and follow playback progress as they review a coach’s reply."
+    ],
+    "links": {
+      "App Store": "https://apps.apple.com/nl/app/taaly/id6451190448?l=en-GB",
+      "Google Play": "https://play.google.com/store/apps/details?id=com.language.taaly"
+    }
+  },
+  {
+    "id": "fakkarni",
+    "name": "Fakkarni",
+    "sub": [
+      "منبّه الفجر وخطة يومية لحفظ القرآن",
+      "Fajr alarms and daily Quran review"
+    ],
+    "desc": [
+      "بنيت تطبيقين أصليين لأندرويد وiOS يجمعان مواقيت الصلاة والأذان ومنبّهًا خاصًا للفجر. ينتقل القارئ من ورد اليوم إلى خريطة تبيّن ما حفظه وما يحتاج إلى مراجعة.",
+      "I built native iOS and Android apps with prayer times, adhan reminders and a dedicated Fajr alarm. Readers can move from today’s verses to a map of their memorisation progress."
+    ],
+    "skills": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Swift",
+      "SwiftUI",
+      "Android"
+    ],
+    "role": [
+      "مطور تطبيقات iOS وAndroid",
+      "Native iOS and Android Developer"
+    ],
+    "platforms": [
+      "mobile"
+    ],
+    "images": [
+      {
+        "src": "/images/fakkarni0.webp",
+        "alt": [
+          "الصفحة الرئيسية",
+          "Daily overview"
+        ]
+      },
+      {
+        "src": "/images/fakkarni1.webp",
+        "alt": [
+          "ورد اليوم",
+          "Daily review"
+        ]
+      },
+      {
+        "src": "/images/fakkarni2.webp",
+        "alt": [
+          "العبادات",
+          "Worship"
+        ]
+      },
+      {
+        "src": "/images/fakkarni3.webp",
+        "alt": [
+          "خريطة الحفظ",
+          "Memorisation map"
+        ]
+      },
+      {
+        "src": "/images/fakkarni4.webp",
+        "alt": [
+          "منبّه الفجر",
+          "Fajr alarm"
+        ]
+      }
+    ],
+    "solution": [
+      "صمّمت شاشات القراءة بالعربية باستخدام SwiftUI وJetpack Compose، وأتحت تنزيل التلاوات ليستطيع القارئ الاستماع والمراجعة دون اتصال.",
+      "I used SwiftUI and Jetpack Compose for right-to-left reading screens. Readers can download recitations ahead of time and listen during an offline review."
+    ]
+  },
+  {
+    "id": "ella",
+    "name": "EllaMart",
+    "sub": [
+      "معاينة المنتجات وإضافتها إلى السلة دون مغادرة العروض",
+      "Compare offers without losing your place"
+    ],
+    "desc": [
+      "يستطيع المتسوّق فتح تفاصيل عرض وإضافة المنتج إلى سلة جانبية ثم متابعة التصفّح من الموضع نفسه. بنيت هذه التجربة لتسهيل المقارنة بين العروض المتجاورة.",
+      "I built a quick view and a slide-out cart so shoppers can inspect a deal, add it to their basket and continue comparing offers from the same spot in the list."
+    ],
+    "skills": [
+      "Vue.js",
+      "Pinia",
+      "Vuetify",
+      "JavaScript",
+      "Vue Router"
+    ],
+    "role": [
+      "مطور واجهات ويب",
+      "Front-End Developer"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "images": [
+      {
+        "src": "/images/ella0.webp",
+        "alt": [
+          "عرض ترويجي في المتجر",
+          "Storefront promotion"
+        ]
+      }
+    ],
+    "solution": [
+      "ربطت صفحات التصنيفات وتفاصيل المنتج ونموذج إتمام الطلب باستخدام Vue Router، وأضفت حالات تحميل توضّح متى تصل بيانات المنتجات.",
+      "I connected categories, product pages and checkout with Vue Router. Loading states distinguish a request in progress from an empty product list."
+    ],
+    "links": {
+      "GitHub": "https://github.com/mohamed-rawash/ellamart-vue-app"
+    }
+  },
+  {
+    "id": "chini",
+    "name": "Chini",
+    "sub": [
+      "من نطق الكلمة بالصينية إلى اختبار قصير",
+      "Mandarin vocabulary, pronunciation and quizzes"
+    ],
+    "desc": [
+      "يرى المتعلّم الكلمة الصينية مع نطقها بنظام Pinyin وأمثلة في سياقها ومفردات مرتبطة بها. ويمكنه حفظ الكلمات والأمثال والعودة للتدريب عبر اختبارات قصيرة.",
+      "I paired Mandarin words with Pinyin, example sentences and related vocabulary. Learners can save unfamiliar words and proverbs, then practise with short quizzes."
+    ],
+    "skills": [
+      "Flutter",
+      "Cubit",
+      "Firebase",
+      "Dart",
+      "Localization"
+    ],
+    "role": [
+      "مطور تطبيقات Flutter",
+      "Flutter Developer"
+    ],
+    "platforms": [
+      "mobile"
+    ],
+    "images": [
+      {
+        "src": "/images/chini0.webp",
+        "alt": [
+          "أيقونة التطبيق",
+          "App icon"
+        ]
+      },
+      {
+        "src": "/images/chini1.webp",
+        "alt": [
+          "صورة الترحيب",
+          "Onboarding artwork"
+        ]
+      },
+      {
+        "src": "/images/chini2.webp",
+        "alt": [
+          "صورة السفر",
+          "Travel artwork"
+        ]
+      }
+    ],
+    "solution": [
+      "فصلت جلب المحتوى عن إدارة الأسئلة والإجابات باستخدام Cubit، وربطت تسجيل الدخول والملفات الشخصية بـFirebase.",
+      "I kept vocabulary retrieval separate from quiz progress. Repositories load the content, a Cubit tracks answers and Firebase handles sign-in and profiles."
+    ]
+  },
+  {
+    "id": "locale",
+    "name": "LocaleCheck",
+    "sub": [
+      "اكتشاف أخطاء التعريب قبل إصدار التطبيق",
+      "Catch missing Arabic translations before release"
+    ],
+    "desc": [
+      "قد تحتوي الترجمة على نص صحيح لكن ينقصها متغيّر مثل اسم العميل. بنيت أداة تقارن ملفات الترجمة العربية والإنجليزية داخل المتصفح وتحدّد المفاتيح المفقودة والنصوص الفارغة واختلاف المتغيّرات.",
+      "A translation can read well and still drop a customer’s name. I built a browser tool that compares English and Arabic files and flags mismatched placeholders, missing keys and blank values."
+    ],
+    "skills": [
+      "JavaScript",
+      "Flutter",
+      "JSON",
+      "Localization",
+      "QA"
+    ],
+    "role": [
+      "مطور أدوات ويب",
+      "Web Developer"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "images": [
+      {
+        "src": "/images/locale0.webp",
+        "alt": [
+          "واجهة فحص الترجمة",
+          "Translation checker"
+        ]
+      }
+    ],
+    "solution": [
+      "تبقى ملفات ARB وJSON على جهاز المستخدم. تُحال صيغ الجمع المعقّدة للمراجعة البشرية، ويمكن للفريق تصدير النتائج بصيغة JSON أو طباعة التقرير.",
+      "ARB and flat JSON files stay on the user’s device. The tool separates complex ICU messages for human review and exports a printable report or a JSON file."
+    ]
+  },
+  {
+    "id": "bookly",
+    "name": "Bookly",
+    "sub": [
+      "معاينة الكتب واستكشاف عناوين مشابهة",
+      "Preview books and explore related titles"
+    ],
+    "desc": [
+      "بنيت فهرسًا لكتب البرمجة يعتمد على Google Books. يختار القارئ كتابًا من الإصدارات الحديثة أو العناوين المميّزة، ثم يطالع معاينة أو ينتقل إلى كتب مشابهة من صفحة التفاصيل.",
+      "I built a programming book catalogue with Google Books. Readers can open a featured or recent title, preview it and explore related books without starting another search."
+    ],
+    "skills": [
+      "Flutter",
+      "Cubit",
+      "Dio",
+      "GoRouter",
+      "REST API"
+    ],
+    "role": [
+      "مطور تطبيقات Flutter",
+      "Flutter Developer"
+    ],
+    "platforms": [
+      "mobile"
+    ],
+    "images": [
+      {
+        "src": "/images/bookly0.webp",
+        "alt": [
+          "شاشات تصفح الكتب",
+          "Book browsing screens"
+        ]
+      }
+    ],
+    "solution": [
+      "خصّصت Cubit مستقلًا لكل قائمة، بحيث يمكن إعادة تحميل الإصدارات الحديثة دون مقاطعة تصفّح الكتب المميّزة.",
+      "I gave each list its own Cubit. If recent books need to reload, readers can still browse the featured shelf."
+    ],
+    "links": {
+      "GitHub": "https://github.com/mohamed-rawash/bookly-app"
+    }
+  }
+]
