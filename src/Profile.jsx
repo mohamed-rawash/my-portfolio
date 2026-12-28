@@ -51,14 +51,14 @@ export function About() {
         </h2>
         <p>
           {t(
-            'At KUN, I’m responsible for the Flutter app sellers use to run their stores. A single order can touch stock, shipping, refunds and earnings. My job is to keep those steps connected, in Arabic and English.',
-            'أتولّى تطوير تطبيق البائع في KUN. الطلب الواحد قد يغيّر المخزون، ويتطلّب شحنًا أو استرجاعًا، ويؤثر في أرباح المتجر. مهمتي أن يتمكّن البائع من متابعة كل خطوة بوضوح، بالعربية والإنجليزية.',
+            'I build mobile apps in Flutter, SwiftUI and Jetpack Compose. At KUN, I’m responsible for the seller app, where merchants manage stock, ship orders and review refunds in Arabic or English.',
+            'أطوّر تطبيقات الموبايل باستخدام Flutter وSwiftUI وJetpack Compose. في KUN أتولّى تطوير تطبيق البائع الذي يتيح للتجّار إدارة المخزون وشحن الطلبات ومراجعة المرتجعات بالعربية والإنجليزية.',
           )}
         </p>
         <p>
           {t(
-            'I work with designers and backend engineers from the first Figma screens through release. After launch, I trace crashes in Firebase, write tests for the failures I find and ship fixes through TestFlight and Google Play.',
-            'أعمل مع فريقَي التصميم والخدمات الخلفية من أول شاشة في Figma حتى النشر. وبعد الإطلاق، أتتبّع الأعطال في Firebase وأكتب اختبارات للحالات التي تسببت فيها، ثم أجهّز الإصلاحات للاختبار والإصدار.',
+            'For Bebo, I connected three interfaces around a single appointment. A customer books on mobile, staff check them in through a Vue dashboard, and the owner updates services and prices on the React website.',
+            'في Bebo ربطت تطبيق الموبايل بواجهتَين للويب. يحجز العميل موعدًا من هاتفه، ويسجّل الفريق حضوره من لوحة تحكّم بنيتها بـVue، ويحدّث صاحب الصالون الخدمات والأسعار على الموقع الذي طوّرته بـReact.',
           )}
         </p>
         <div className="downloads">
@@ -68,20 +68,20 @@ export function About() {
           </a>
         </div>
       </div>
-      <dl className="expertise">
-        <dt>{t('Mobile engineering', 'هندسة تطبيقات الموبايل')}</dt>
+      <dl className="expertise" id="skills">
+        <dt>{t('Mobile app development', 'تطوير تطبيقات الموبايل')}</dt>
         <dd dir="ltr">Flutter, Dart, BLoC, Cubit, Riverpod, SwiftUI, Jetpack Compose</dd>
+        <dt>{t('Front-end development', 'تطوير واجهات الويب')}</dt>
+        <dd dir="ltr">React, Vue.js, JavaScript, HTML, CSS, Pinia, Vuetify</dd>
         <dt>{t('Payments & live sessions', 'الدفع والجلسات المباشرة')}</dt>
         <dd dir="ltr">Stripe, In-App Purchases, Agora, LiveKit, WebRTC</dd>
         <dt>{t('Data & integrations', 'البيانات والربط بالأنظمة')}</dt>
-        <dd dir="ltr">GraphQL, REST, Firebase, Odoo, Hive, SQLite</dd>
+        <dd dir="ltr">GraphQL, REST, Node.js, Express, Firebase, Odoo, Hive, SQLite</dd>
         <dt>{t('Testing & releases', 'الاختبارات والإصدارات')}</dt>
         <dd dir="ltr">
           BLoC testing, GitHub Actions, Crashlytics, TestFlight, App Store Connect, Google Play
           Console
         </dd>
-        <dt>{t('Web & dashboards', 'الويب ولوحات التحكم')}</dt>
-        <dd dir="ltr">React, Vue.js, JavaScript, Node.js, Express</dd>
       </dl>
     </section>
   )
@@ -120,10 +120,15 @@ export function Experience() {
   ]
   return (
     <section className="wrap section experience" id="experience">
-      <h2>
-        {t('Experience', 'الخبرة المهنية')}
-        <span className="accent">.</span>
-      </h2>
+      <div className="career-intro">
+        <h2>
+          {t('Experience', 'الخبرة المهنية')}
+          <span className="accent">.</span>
+        </h2>
+        <div className="career-art">
+          <img src="/images/development.webp" width="920" height="1150" loading="lazy" alt="" />
+        </div>
+      </div>
       <ol>
         {jobs.map((job) => (
           <li key={job.company}>
@@ -177,8 +182,8 @@ export function Contact() {
         </h2>
         <p>
           {t(
-            'Starting a Flutter app, adding payments or getting a release ready for the stores? Tell me what’s working, what’s missing and when you want to launch.',
-            'هل تبدأ تطبيق Flutter جديدًا، أم تحتاج إلى دمج الدفع أو تجهيز إصدار للنشر؟ أرسل لي ما أنجزته حتى الآن، وما تحتاجه، وموعد الإطلاق المستهدف.',
+            'Need a mobile app, a storefront or a dashboard for your team? Tell me who will use it, what they need to do and when you want to launch.',
+            'هل تحتاج إلى تطبيق موبايل أو واجهة متجر أو لوحة تحكّم لفريقك؟ احكِ لي عن المستخدمين، وما يحتاجون إلى إنجازه، وموعد الإطلاق المستهدف.',
           )}
         </p>
         <a className="email" href={'mailto:' + email}>

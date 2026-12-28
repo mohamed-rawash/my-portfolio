@@ -22,7 +22,11 @@ export default function Projects() {
   const [slide, setSlide] = useState(0)
   const dialog = useRef(null)
   const visible = projects.filter((p) => filter === 'all' || p.platforms.includes(filter))
-  const filters = { all: t('All', 'الكل'), mobile: t('Mobile', 'موبايل'), web: t('Web', 'ويب') }
+  const filters = {
+    all: t('All', 'الكل'),
+    mobile: t('Mobile apps', 'تطبيقات الموبايل'),
+    web: t('Front-end', 'واجهات الويب'),
+  }
   const image = project?.images[slide]
   const count = project?.images.length
   const move = (offset) => setSlide((current) => (current + count + offset) % count)

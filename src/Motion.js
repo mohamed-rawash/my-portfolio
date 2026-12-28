@@ -28,7 +28,7 @@ export function useMotion() {
     )
     document
       .querySelectorAll(
-        '.work-title, .about > div, .expertise, .experience li, .contact > div, form',
+        '.work-title, .about > div, .expertise, .career-intro, .experience li, .contact > div, form',
       )
       .forEach((el) => observer.observe(el))
     return () => {

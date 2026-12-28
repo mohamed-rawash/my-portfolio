@@ -156,11 +156,11 @@ function Hero() {
         </h1>
         <p>
           <strong>
-            {t('Flutter developer and mobile engineer.', 'مهندس تطبيقات موبايل ومطوّر Flutter.')}
+            {t('Mobile App & Front-End Developer', 'مطوّر تطبيقات موبايل وواجهات ويب')}
           </strong>{' '}
           {t(
-            'For over three years, I’ve shipped iOS and Android apps for retailers, language learners and sales teams.',
-            'منذ أكثر من ٣ سنوات، أطوّر تطبيقات للتسوّق والتعليم وإدارة الأعمال وأنشرها على iOS وAndroid.',
+            'I’ve spent over three years shipping iOS and Android apps. I also build storefronts and dashboards with React and Vue.',
+            'أطوّر تطبيقات iOS وAndroid وأنشرها منذ أكثر من ٣ سنوات. وأبني واجهات المتاجر ولوحات التحكم باستخدام React وVue.',
           )}
         </p>
         <div className="hero-links">
@@ -190,8 +190,8 @@ export default function App() {
     document.documentElement.lang = lang
     document.documentElement.dir = ar ? 'rtl' : 'ltr'
     document.title = ar
-      ? 'محمد رواش — مهندس تطبيقات موبايل ومطوّر Flutter'
-      : 'Mohamed Rawash — Flutter Developer & Mobile Engineer'
+      ? 'محمد رواش — مطوّر تطبيقات موبايل وواجهات ويب'
+      : 'Mohamed Rawash — Mobile App & Front-End Developer'
     try {
       localStorage.setItem('language', lang)
     } catch {

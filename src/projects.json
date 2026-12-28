@@ -75,8 +75,8 @@
     "id": "bebo",
     "name": "Bebo",
     "sub": [
-      "حجوزات الصالون من هاتف العميل إلى جدول الفريق",
-      "Barbershop bookings, check-in and loyalty"
+      "تطبيق حجز ولوحة تحكّم وموقع للصالون",
+      "Booking app, staff dashboard and website"
     ],
     "desc": [
       "يختار العميل الخدمة والموعد من هاتفه، ويظهر الحجز في جدول الصالون. عند وصوله، يسجّل الفريق حضوره من لوحة الإدارة وتُضاف الزيارة إلى بطاقة الولاء.",
@@ -184,6 +184,48 @@
     }
   },
   {
+    "id": "ella",
+    "name": "EllaMart",
+    "sub": [
+      "معاينة المنتجات وإضافتها إلى السلة دون مغادرة العروض",
+      "Compare offers without losing your place"
+    ],
+    "desc": [
+      "يستطيع المتسوّق فتح تفاصيل عرض وإضافة المنتج إلى سلة جانبية ثم متابعة التصفّح من الموضع نفسه. بنيت هذه التجربة لتسهيل المقارنة بين العروض المتجاورة.",
+      "I built a quick view and a slide-out cart so shoppers can inspect a deal, add it to their basket and continue comparing offers from the same spot in the list."
+    ],
+    "skills": [
+      "Vue.js",
+      "Pinia",
+      "Vuetify",
+      "JavaScript",
+      "Vue Router"
+    ],
+    "role": [
+      "مطور واجهات ويب",
+      "Front-End Developer"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "images": [
+      {
+        "src": "/images/ella0.webp",
+        "alt": [
+          "عرض ترويجي في المتجر",
+          "Storefront promotion"
+        ]
+      }
+    ],
+    "solution": [
+      "ربطت صفحات التصنيفات وتفاصيل المنتج ونموذج إتمام الطلب باستخدام Vue Router، وأضفت حالات تحميل توضّح متى تصل بيانات المنتجات.",
+      "I connected categories, product pages and checkout with Vue Router. Loading states distinguish a request in progress from an empty product list."
+    ],
+    "links": {
+      "GitHub": "https://github.com/mohamed-rawash/ellamart-vue-app"
+    }
+  },
+  {
     "id": "fakkarni",
     "name": "Fakkarni",
     "sub": [
@@ -249,48 +291,6 @@
       "صمّمت شاشات القراءة بالعربية باستخدام SwiftUI وJetpack Compose، وأتحت تنزيل التلاوات ليستطيع القارئ الاستماع والمراجعة دون اتصال.",
       "I used SwiftUI and Jetpack Compose for right-to-left reading screens. Readers can download recitations ahead of time and listen during an offline review."
     ]
-  },
-  {
-    "id": "ella",
-    "name": "EllaMart",
-    "sub": [
-      "معاينة المنتجات وإضافتها إلى السلة دون مغادرة العروض",
-      "Compare offers without losing your place"
-    ],
-    "desc": [
-      "يستطيع المتسوّق فتح تفاصيل عرض وإضافة المنتج إلى سلة جانبية ثم متابعة التصفّح من الموضع نفسه. بنيت هذه التجربة لتسهيل المقارنة بين العروض المتجاورة.",
-      "I built a quick view and a slide-out cart so shoppers can inspect a deal, add it to their basket and continue comparing offers from the same spot in the list."
-    ],
-    "skills": [
-      "Vue.js",
-      "Pinia",
-      "Vuetify",
-      "JavaScript",
-      "Vue Router"
-    ],
-    "role": [
-      "مطور واجهات ويب",
-      "Front-End Developer"
-    ],
-    "platforms": [
-      "web"
-    ],
-    "images": [
-      {
-        "src": "/images/ella0.webp",
-        "alt": [
-          "عرض ترويجي في المتجر",
-          "Storefront promotion"
-        ]
-      }
-    ],
-    "solution": [
-      "ربطت صفحات التصنيفات وتفاصيل المنتج ونموذج إتمام الطلب باستخدام Vue Router، وأضفت حالات تحميل توضّح متى تصل بيانات المنتجات.",
-      "I connected categories, product pages and checkout with Vue Router. Loading states distinguish a request in progress from an empty product list."
-    ],
-    "links": {
-      "GitHub": "https://github.com/mohamed-rawash/ellamart-vue-app"
-    }
   },
   {
     "id": "chini",
