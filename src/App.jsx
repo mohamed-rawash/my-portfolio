@@ -51,7 +51,7 @@ function Header() {
           aria-label={t('Mohamed Rawash, home', 'محمد رواش، الرئيسية')}
           onClick={() => setOpen(false)}
         >
-          <img src="/rawash.svg" width="142" height="32" alt="Rawash" />
+          <img src="/rawash.svg?v=19b" width="147" height="32" alt="Rawash" />
         </a>
         <nav id="links" className={open ? 'open' : ''} aria-label={t('Main', 'الرئيسية')}>
           {sections.map(([id, en, arabic]) => (

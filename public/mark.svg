@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Rawash">
-  <style>@media(prefers-color-scheme:dark){.body{fill:#faf9f6}}</style>
-  <path class="body" fill="#191919" d="M3 14 14 3h16a15 15 0 0 1 0 30H18l11-11a4 4 0 1 0 0-8ZM3 18h19L3 37Z"/>
-  <path fill="#ff6026" d="M17 36h16l9 9H26Z"/>
-</svg>
+<svg role="img" aria-label="Rawash 19B" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><style>@media(prefers-color-scheme:dark){.body{fill:#faf9f6}}</style><g transform="translate(1.0000000000000036 3.81818181818182) scale(0.5636363636363636)"><path class="body" fill="#19191a" fill-rule="evenodd" d="M4 0H71C110 0 119 45 90 62L110 98H83L62 63H69C96 63 98 20 71 20C40 20 45 61 12 76V8Z"/><path fill="#ff6026" fill-rule="evenodd" d="M0 96C40 87 33 30 68 30C84 30 84 54 68 54H57C46 87 27 103 0 96Z M63.2 42a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0-9.6 0Z"/></g></svg>
